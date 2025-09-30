@@ -1,0 +1,965 @@
+[
+  {
+    "id": "1",
+    "name": "iPhone 15 Pro Max",
+    "description": "The most advanced iPhone yet with titanium design, A17 Pro chip, and professional camera system.",
+    "price": 1199,
+    "originalPrice": 1299,
+    "category": "Electronics",
+    "subcategory": "Smartphones",
+    "brand": "Apple",
+    "rating": 4.8,
+    "reviewCount": 2847,
+    "images": [
+      "https://images.unsplash.com/photo-1592750475338-74b7b21085ab?w=800",
+      "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=800"
+    ],
+    "inStock": true,
+    "stockQuantity": 15,
+    "tags": ["5G", "Pro Camera", "Titanium", "A17 Pro"],
+    "features": [
+      "6.7-inch Super Retina XDR display",
+      "A17 Pro chip with 6-core GPU",
+      "Pro camera system with 48MP Main camera",
+      "Up to 29 hours video playback"
+    ],
+    "specifications": {
+      "Display": "6.7-inch Super Retina XDR",
+      "Chip": "A17 Pro",
+      "Storage": "128GB",
+      "Camera": "48MP Pro camera system",
+      "Battery": "Up to 29 hours video"
+    },
+    "createdAt": "2024-09-15T10:00:00.000Z",
+    "updatedAt": "2024-09-20T15:30:00.000Z"
+  },
+  {
+    "id": "2",
+    "name": "Samsung Galaxy S24 Ultra",
+    "description": "Premium Android smartphone with S Pen, 200MP camera, and advanced AI features.",
+    "price": 1099,
+    "category": "Electronics",
+    "subcategory": "Smartphones",
+    "brand": "Samsung",
+    "rating": 4.7,
+    "reviewCount": 1924,
+    "images": [
+      "https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?w=800",
+      "https://images.unsplash.com/photo-1567581935884-3349723552ca?w=800"
+    ],
+    "inStock": true,
+    "stockQuantity": 23,
+    "tags": ["S Pen", "200MP Camera", "AI Features", "Android"],
+    "features": [
+      "6.8-inch Dynamic AMOLED 2X display",
+      "Snapdragon 8 Gen 3 processor",
+      "200MP main camera with AI zoom",
+      "Built-in S Pen"
+    ],
+    "specifications": {
+      "Display": "6.8-inch Dynamic AMOLED 2X",
+      "Processor": "Snapdragon 8 Gen 3",
+      "Storage": "256GB",
+      "Camera": "200MP main + ultra-wide + telephoto",
+      "S Pen": "Built-in"
+    },
+    "createdAt": "2024-08-10T09:00:00.000Z",
+    "updatedAt": "2024-09-18T11:20:00.000Z"
+  },
+  {
+    "id": "3",
+    "name": "Nike Air Jordan 1 Retro High",
+    "description": "Classic basketball shoes with premium leather construction and iconic design.",
+    "price": 170,
+    "category": "Clothing",
+    "subcategory": "Shoes",
+    "brand": "Nike",
+    "rating": 4.6,
+    "reviewCount": 3521,
+    "images": [
+      "https://images.unsplash.com/photo-1551107696-a4b0c5a0d9a2?w=800",
+      "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=800"
+    ],
+    "inStock": true,
+    "stockQuantity": 45,
+    "tags": ["Basketball", "Retro", "Leather", "Classic"],
+    "features": [
+      "Premium leather upper",
+      "Air cushioning in sole",
+      "Rubber outsole with pivot point",
+      "Classic colorway"
+    ],
+    "specifications": {
+      "Material": "Premium leather",
+      "Sole": "Rubber with Air cushioning",
+      "Closure": "Lace-up",
+      "Style": "High-top basketball shoe"
+    },
+    "createdAt": "2024-07-22T14:30:00.000Z",
+    "updatedAt": "2024-09-12T16:45:00.000Z"
+  },
+  {
+    "id": "4",
+    "name": "Sony WH-1000XM5 Headphones",
+    "description": "Industry-leading noise-canceling wireless headphones with superior sound quality.",
+    "price": 349,
+    "category": "Electronics",
+    "subcategory": "Headphones",
+    "brand": "Sony",
+    "rating": 4.9,
+    "reviewCount": 4210,
+    "images": [
+      "https://images.unsplash.com/photo-1590658268034-6bf28106923c?w=800",
+      "https://images.unsplash.com/photo-1618366712010-f33c1b4c79b7?w=800"
+    ],
+    "inStock": true,
+    "stockQuantity": 30,
+    "tags": ["Noise-Canceling", "Wireless", "Hi-Res Audio", "Comfort"],
+    "features": [
+      "Advanced noise cancellation with 8 microphones",
+      "30-hour battery life",
+      "Hi-Res Audio support",
+      "Soft-fit leather earpads"
+    ],
+    "specifications": {
+      "Type": "Over-ear wireless",
+      "Battery": "30 hours",
+      "Audio": "Hi-Res Audio",
+      "Microphones": "8"
+    },
+    "createdAt": "2024-06-10T08:00:00.000Z",
+    "updatedAt": "2024-09-25T12:00:00.000Z"
+  },
+  {
+    "id": "5",
+    "name": "Dell XPS 13 Laptop",
+    "description": "Compact 13-inch laptop with 11th Gen Intel processors and stunning 4K display.",
+    "price": 1299,
+    "category": "Electronics",
+    "subcategory": "Laptops",
+    "brand": "Dell",
+    "rating": 4.5,
+    "reviewCount": 1563,
+    "images": [
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800",
+      "https://images.unsplash.com/photo-1593642632823-8f785ba67e45?w=800"
+    ],
+    "inStock": true,
+    "stockQuantity": 10,
+    "tags": ["4K Display", "Portable", "Intel i7", "Lightweight"],
+    "features": [
+      "13.4-inch 4K UHD+ display",
+      "11th Gen Intel Core i7",
+      "16GB RAM, 512GB SSD",
+      "Up to 14 hours battery life"
+    ],
+    "specifications": {
+      "Display": "13.4-inch 4K UHD+",
+      "Processor": "Intel Core i7-1185G7",
+      "Storage": "512GB SSD",
+      "RAM": "16GB"
+    },
+    "createdAt": "2024-05-20T09:30:00.000Z",
+    "updatedAt": "2024-09-10T14:15:00.000Z"
+  },
+  {
+    "id": "6",
+    "name": "Adidas Ultraboost 5X",
+    "description": "High-performance running shoes with responsive cushioning and breathable upper.",
+    "price": 180,
+    "category": "Clothing",
+    "subcategory": "Shoes",
+    "brand": "Adidas",
+    "rating": 4.7,
+    "reviewCount": 2789,
+    "images": [
+      "https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=800",
+      "https://images.unsplash.com/photo-1605408499391-6368c628ef42?w=800"
+    ],
+    "inStock": true,
+    "stockQuantity": 50,
+    "tags": ["Running", "Boost Cushioning", "Breathable", "Athletic"],
+    "features": [
+      "Boost midsole for energy return",
+      "Primeknit+ upper for breathability",
+      "Continental rubber outsole",
+      "Lightweight design"
+    ],
+    "specifications": {
+      "Material": "Primeknit+",
+      "Sole": "Continental rubber",
+      "Cushioning": "Boost",
+      "Style": "Running shoe"
+    },
+    "createdAt": "2024-08-05T11:00:00.000Z",
+    "updatedAt": "2024-09-15T17:20:00.000Z"
+  },
+  {
+    "id": "7",
+    "name": "Canon EOS R5 Camera",
+    "description": "Professional mirrorless camera with 45MP sensor and 8K video recording.",
+    "price": 3899,
+    "category": "Electronics",
+    "subcategory": "Cameras",
+    "brand": "Canon",
+    "rating": 4.9,
+    "reviewCount": 987,
+    "images": [
+      "https://images.unsplash.com/photo-1519638399536-3b998d7f0993?w=800",
+      "https://images.unsplash.com/photo-1516035069371-29a1b244cc49?w=800"
+    ],
+    "inStock": true,
+    "stockQuantity": 8,
+    "tags": ["Mirrorless", "8K Video", "45MP Sensor", "Professional"],
+    "features": [
+      "45MP full-frame CMOS sensor",
+      "8K video recording",
+      "Dual Pixel CMOS AF II",
+      "Up to 20 fps shooting"
+    ],
+    "specifications": {
+      "Sensor": "45MP full-frame CMOS",
+      "Video": "8K RAW",
+      "Autofocus": "Dual Pixel CMOS AF II",
+      "Frame Rate": "Up to 20 fps"
+    },
+    "createdAt": "2024-04-15T10:00:00.000Z",
+    "updatedAt": "2024-09-01T13:45:00.000Z"
+  },
+  {
+    "id": "8",
+    "name": "Bose QuietComfort 45 Earbuds",
+    "description": "Wireless earbuds with world-class noise cancellation and crisp audio.",
+    "price": 199,
+    "category": "Electronics",
+    "subcategory": "Earbuds",
+    "brand": "Bose",
+    "rating": 4.6,
+    "reviewCount": 2345,
+    "images": [
+      "https://images.unsplash.com/photo-1598331668673-0d3d1e0cce33?w=800",
+      "https://images.unsplash.com/photo-1606220588913-d6f7d827e7e0?w=800"
+    ],
+    "inStock": true,
+    "stockQuantity": 40,
+    "tags": ["Noise-Canceling", "Wireless", "Bluetooth", "Earbuds"],
+    "features": [
+      "Active noise cancellation",
+      "Up to 7 hours battery life",
+      "IPX4 water resistance",
+      "Customizable touch controls"
+    ],
+    "specifications": {
+      "Type": "In-ear wireless",
+      "Battery": "7 hours",
+      "Water Resistance": "IPX4",
+      "Controls": "Touch"
+    },
+    "createdAt": "2024-07-01T12:00:00.000Z",
+    "updatedAt": "2024-09-20T10:30:00.000Z"
+  },
+  {
+    "id": "9",
+    "name": "Levi's 501 Original Jeans",
+    "description": "Timeless straight-fit jeans with durable denim and classic five-pocket styling.",
+    "price": 69,
+    "category": "Clothing",
+    "subcategory": "Jeans",
+    "brand": "Levi's",
+    "rating": 4.5,
+    "reviewCount": 5678,
+    "images": [
+      "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=800",
+      "https://images.unsplash.com/photo-1542272604-787c3835535d?w=800"
+    ],
+    "inStock": true,
+    "stockQuantity": 60,
+    "tags": ["Denim", "Straight Fit", "Classic", "Casual"],
+    "features": [
+      "100% cotton denim",
+      "Button fly closure",
+      "Five-pocket styling",
+      "Regular fit through thigh"
+    ],
+    "specifications": {
+      "Material": "100% cotton",
+      "Fit": "Straight",
+      "Closure": "Button fly",
+      "Style": "Casual jeans"
+    },
+    "createdAt": "2024-06-20T15:00:00.000Z",
+    "updatedAt": "2024-09-10T09:00:00.000Z"
+  },
+  {
+    "id": "10",
+    "name": "LG OLED55C4 55-inch TV",
+    "description": "Stunning 4K OLED TV with deep blacks, vibrant colors, and Dolby Vision IQ.",
+    "price": 1499,
+    "category": "Electronics",
+    "subcategory": "Televisions",
+    "brand": "LG",
+    "rating": 4.8,
+    "reviewCount": 1342,
+    "images": [
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800",
+      "https://images.unsplash.com/photo-1593359677879-a4bb92f280d7?w=800"
+    ],
+    "inStock": true,
+    "stockQuantity": 12,
+    "tags": ["4K", "OLED", "Dolby Vision", "Smart TV"],
+    "features": [
+      "55-inch 4K OLED display",
+      "a9 Gen 7 AI Processor",
+      "Dolby Vision IQ and Atmos",
+      "webOS smart platform"
+    ],
+    "specifications": {
+      "Display": "55-inch 4K OLED",
+      "Processor": "a9 Gen 7 AI",
+      "Audio": "Dolby Atmos",
+      "Smart Platform": "webOS"
+    },
+    "createdAt": "2024-05-10T11:00:00.000Z",
+    "updatedAt": "2024-09-22T14:00:00.000Z"
+  },
+  {
+    "id": "11",
+    "name": "Ray-Ban Aviator Sunglasses",
+    "description": "Iconic aviator sunglasses with polarized lenses and durable metal frame.",
+    "price": 150,
+    "category": "Accessories",
+    "subcategory": "Sunglasses",
+    "brand": "Ray-Ban",
+    "rating": 4.7,
+    "reviewCount": 4123,
+    "images": [
+      "https://images.unsplash.com/photo-1511497580567-2c5d1a6d4e2a?w=800",
+      "https://images.unsplash.com/photo-1504553101389-41a8f7e19167?w=800"
+    ],
+    "inStock": true,
+    "stockQuantity": 75,
+    "tags": ["Aviator", "Polarized", "Metal Frame", "Classic"],
+    "features": [
+      "Polarized crystal lenses",
+      "Adjustable nose pads",
+      "Durable metal frame",
+      "UVA/UVB protection"
+    ],
+    "specifications": {
+      "Lens": "Polarized crystal",
+      "Frame": "Metal",
+      "Protection": "UVA/UVB",
+      "Style": "Aviator"
+    },
+    "createdAt": "2024-03-15T10:00:00.000Z",
+    "updatedAt": "2024-09-05T12:30:00.000Z"
+  },
+  {
+    "id": "12",
+    "name": "Dyson V15 Detect Vacuum",
+    "description": "Cordless vacuum with laser dust detection and powerful suction.",
+    "price": 699,
+    "category": "Home Appliances",
+    "subcategory": "Vacuums",
+    "brand": "Dyson",
+    "rating": 4.8,
+    "reviewCount": 876,
+    "images": [
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800",
+      "https://images.unsplash.com/photo-1597931753179-5b5f23e432e1?w=800"
+    ],
+    "inStock": true,
+    "stockQuantity": 20,
+    "tags": ["Cordless", "Laser Detection", "Powerful Suction", "Smart"],
+    "features": [
+      "Laser Slim Fluffy cleaner head",
+      "Up to 60 minutes run time",
+      "LCD screen for real-time reporting",
+      "Advanced filtration system"
+    ],
+    "specifications": {
+      "Type": "Cordless stick",
+      "Run Time": "60 minutes",
+      "Filtration": "Advanced whole-machine",
+      "Display": "LCD"
+    },
+    "createdAt": "2024-04-01T09:00:00.000Z",
+    "updatedAt": "2024-09-15T11:45:00.000Z"
+  },
+  {
+    "id": "13",
+    "name": "Nintendo Switch OLED",
+    "description": "Enhanced gaming console with a vibrant 7-inch OLED screen and improved audio.",
+    "price": 349,
+    "category": "Electronics",
+    "subcategory": "Gaming Consoles",
+    "brand": "Nintendo",
+    "rating": 4.7,
+    "reviewCount": 2987,
+    "images": [
+      "https://images.unsplash.com/photo-1631631480669-535cc25f2f06?w=800",
+      "https://images.unsplash.com/photo-1621259182978-f5cb6e7b08b6?w=800"
+    ],
+    "inStock": true,
+    "stockQuantity": 25,
+    "tags": ["OLED", "Portable", "Gaming", "Hybrid Console"],
+    "features": [
+      "7-inch OLED screen",
+      "64GB internal storage",
+      "Enhanced audio in handheld mode",
+      "Adjustable stand"
+    ],
+    "specifications": {
+      "Display": "7-inch OLED",
+      "Storage": "64GB",
+      "Battery": "Up to 9 hours",
+      "Mode": "Handheld/TV/Tabletop"
+    },
+    "createdAt": "2024-06-01T10:30:00.000Z",
+    "updatedAt": "2024-09-20T16:00:00.000Z"
+  },
+  {
+    "id": "14",
+    "name": "Patagonia Nano Puff Jacket",
+    "description": "Lightweight, water-resistant jacket with synthetic insulation for warmth.",
+    "price": 199,
+    "category": "Clothing",
+    "subcategory": "Jackets",
+    "brand": "Patagonia",
+    "rating": 4.6,
+    "reviewCount": 1432,
+    "images": [
+      "https://images.unsplash.com/photo-1512436998370-71f901093ff3?w=800",
+      "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=800"
+    ],
+    "inStock": true,
+    "stockQuantity": 35,
+    "tags": ["Lightweight", "Water-Resistant", "Insulated", "Eco-Friendly"],
+    "features": [
+      "PrimaLoft Gold Insulation",
+      "DWR water-repellent finish",
+      "Packable into its own pocket",
+      "Recycled polyester shell"
+    ],
+    "specifications": {
+      "Material": "Recycled polyester",
+      "Insulation": "PrimaLoft Gold",
+      "Finish": "DWR water-repellent",
+      "Fit": "Regular"
+    },
+    "createdAt": "2024-08-15T13:00:00.000Z",
+    "updatedAt": "2024-09-10T10:00:00.000Z"
+  },
+  {
+    "id": "15",
+    "name": "KitchenAid Stand Mixer",
+    "description": "Versatile stand mixer with 10-speed settings and multiple attachments.",
+    "price": 399,
+    "category": "Home Appliances",
+    "subcategory": "Kitchen Appliances",
+    "brand": "KitchenAid",
+    "rating": 4.9,
+    "reviewCount": 3210,
+    "images": [
+      "https://images.unsplash.com/photo-1587314168485-3236d671c1f7?w=800",
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800"
+    ],
+    "inStock": true,
+    "stockQuantity": 15,
+    "tags": ["Mixer", "10-Speed", "Kitchen", "Durable"],
+    "features": [
+      "5-quart stainless steel bowl",
+      "10-speed slide control",
+      "Tilt-head design",
+      "Multiple attachment hub"
+    ],
+    "specifications": {
+      "Capacity": "5-quart",
+      "Speeds": "10",
+      "Material": "Stainless steel bowl",
+      "Design": "Tilt-head"
+    },
+    "createdAt": "2024-07-10T12:00:00.000Z",
+    "updatedAt": "2024-09-18T15:30:00.000Z"
+  },
+  {
+    "id": "16",
+    "name": "GoPro HERO12 Black",
+    "description": "Action camera with 5.3K video, HyperSmooth stabilization, and rugged design.",
+    "price": 399,
+    "category": "Electronics",
+    "subcategory": "Cameras",
+    "brand": "GoPro",
+    "rating": 4.7,
+    "reviewCount": 1890,
+    "images": [
+      "https://images.unsplash.com/photo-1601024445121-e5b82f0204ae?w=800",
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800"
+    ],
+    "inStock": true,
+    "stockQuantity": 18,
+    "tags": ["Action Camera", "5.3K Video", "Waterproof", "HyperSmooth"],
+    "features": [
+      "5.3K video at 60fps",
+      "HyperSmooth 6.0 stabilization",
+      "Waterproof up to 33ft",
+      "8x slow-motion at 2.7K"
+    ],
+    "specifications": {
+      "Video": "5.3K at 60fps",
+      "Stabilization": "HyperSmooth 6.0",
+      "Waterproof": "33ft",
+      "Slow-Motion": "8x at 2.7K"
+    },
+    "createdAt": "2024-09-01T09:00:00.000Z",
+    "updatedAt": "2024-09-25T11:00:00.000Z"
+  },
+  {
+    "id": "17",
+    "name": "Under Armour HeatGear T-Shirt",
+    "description": "Breathable, moisture-wicking T-shirt for workouts and casual wear.",
+    "price": 35,
+    "category": "Clothing",
+    "subcategory": "Activewear",
+    "brand": "Under Armour",
+    "rating": 4.5,
+    "reviewCount": 2456,
+    "images": [
+      "https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?w=800",
+      "https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?w=800"
+    ],
+    "inStock": true,
+    "stockQuantity": 80,
+    "tags": ["Moisture-Wicking", "Breathable", "Athletic", "Comfort"],
+    "features": [
+      "HeatGear fabric for breathability",
+      "Moisture-wicking technology",
+      "Anti-odor technology",
+      "Loose fit for comfort"
+    ],
+    "specifications": {
+      "Material": "HeatGear polyester",
+      "Fit": "Loose",
+      "Technology": "Moisture-wicking, anti-odor",
+      "Style": "Athletic T-shirt"
+    },
+    "createdAt": "2024-06-25T14:00:00.000Z",
+    "updatedAt": "2024-09-12T12:00:00.000Z"
+  },
+  {
+    "id": "18",
+    "name": "Anker PowerCore 10000",
+    "description": "Ultra-compact power bank with 10,000mAh capacity and fast charging.",
+    "price": 29,
+    "category": "Electronics",
+    "subcategory": "Accessories",
+    "brand": "Anker",
+    "rating": 4.6,
+    "reviewCount": 5678,
+    "images": [
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800",
+      "https://images.unsplash.com/photo-1606220588913-d6f7d827e7e0?w=800"
+    ],
+    "inStock": true,
+    "stockQuantity": 100,
+    "tags": ["Power Bank", "Fast Charging", "Compact", "Portable"],
+    "features": [
+      "10,000mAh capacity",
+      "PowerIQ fast charging",
+      "Compact and lightweight",
+      "18W USB-C output"
+    ],
+    "specifications": {
+      "Capacity": "10,000mAh",
+      "Output": "18W USB-C",
+      "Charging": "PowerIQ",
+      "Weight": "180g"
+    },
+    "createdAt": "2024-05-15T10:00:00.000Z",
+    "updatedAt": "2024-09-20T09:00:00.000Z"
+  },
+  {
+    "id": "19",
+    "name": "Fitbit Charge 6",
+    "description": "Advanced fitness tracker with heart rate monitoring and built-in GPS.",
+    "price": 159,
+    "category": "Electronics",
+    "subcategory": "Wearables",
+    "brand": "Fitbit",
+    "rating": 4.5,
+    "reviewCount": 1987,
+    "images": [
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800",
+      "https://images.unsplash.com/photo-1606220588913-d6f7d827e7e0?w=800"
+    ],
+    "inStock": true,
+    "stockQuantity": 50,
+    "tags": ["Fitness Tracker", "Heart Rate", "GPS", "Water-Resistant"],
+    "features": [
+      "Built-in GPS for pace and distance",
+      "24/7 heart rate monitoring",
+      "Up to 7 days battery life",
+      "Water-resistant up to 50m"
+    ],
+    "specifications": {
+      "Display": "AMOLED",
+      "Battery": "7 days",
+      "Water Resistance": "50m",
+      "Sensors": "Heart rate, GPS"
+    },
+    "createdAt": "2024-08-01T11:00:00.000Z",
+    "updatedAt": "2024-09-15T14:00:00.000Z"
+  },
+  {
+    "id": "20",
+    "name": "Samsonite Winfield 3 Luggage",
+    "description": "Durable hardside luggage with spinner wheels and TSA-approved lock.",
+    "price": 149,
+    "category": "Accessories",
+    "subcategory": "Luggage",
+    "brand": "Samsonite",
+    "rating": 4.6,
+    "reviewCount": 1678,
+    "images": [
+      "https://images.unsplash.com/photo-1565023323308-8714a60b6c0f?w=800",
+      "https://images.unsplash.com/photo-1581558733647-1b27e7b2e8e9?w=800"
+    ],
+    "inStock": true,
+    "stockQuantity": 30,
+    "tags": ["Hardside", "Spinner Wheels", "TSA Lock", "Durable"],
+    "features": [
+      "Polycarbonate hardside shell",
+      "Four multi-directional spinner wheels",
+      "TSA-approved combination lock",
+      "Spacious interior with organizer"
+    ],
+    "specifications": {
+      "Material": "Polycarbonate",
+      "Wheels": "Four spinner",
+      "Lock": "TSA-approved",
+      "Size": "28-inch"
+    },
+    "createdAt": "2024-07-20T10:00:00.000Z",
+    "updatedAt": "2024-09-10T13:00:00.000Z"
+  },
+  {
+    "id": "21",
+    "name": "Apple Watch Ultra 2",
+    "description": "Rugged smartwatch with advanced fitness tracking, GPS, and titanium case.",
+    "price": 799,
+    "category": "Electronics",
+    "subcategory": "Wearables",
+    "brand": "Apple",
+    "rating": 4.8,
+    "reviewCount": 2103,
+    "images": [
+      "https://images.unsplash.com/photo-1603796846097-3894e6d23526?w=800",
+      "https://images.unsplash.com/photo-1603796846097-3894e6d23527?w=800"
+    ],
+    "inStock": true,
+    "stockQuantity": 25,
+    "tags": ["Smartwatch", "Fitness", "GPS", "Titanium"],
+    "features": [
+      "Titanium case with sapphire crystal",
+      "Precision dual-frequency GPS",
+      "Up to 36 hours battery life",
+      "Water-resistant up to 100m"
+    ],
+    "specifications": {
+      "Display": "1.92-inch Retina",
+      "Case": "Titanium",
+      "Water Resistance": "100m",
+      "Battery": "Up to 36 hours"
+    },
+    "createdAt": "2024-09-01T09:00:00.000Z",
+    "updatedAt": "2024-09-25T10:15:00.000Z"
+  },
+  {
+    "id": "22",
+    "name": "Sony PlayStation 5 Pro",
+    "description": "Next-gen gaming console with 8K graphics and ray tracing for immersive gameplay.",
+    "price": 699,
+    "category": "Electronics",
+    "subcategory": "Gaming Consoles",
+    "brand": "Sony",
+    "rating": 4.9,
+    "reviewCount": 1456,
+    "images": [
+      "https://images.unsplash.com/photo-1606144042614-b040eb7b2c9c?w=800",
+      "https://images.unsplash.com/photo-1607853202273-797f1c22a38e?w=800"
+    ],
+    "inStock": true,
+    "stockQuantity": 10,
+    "tags": ["8K Gaming", "Ray Tracing", "SSD", "Console"],
+    "features": [
+      "8K output with ray tracing",
+      "2TB SSD storage",
+      "DualSense wireless controller",
+      "Tempest 3D AudioTech"
+    ],
+    "specifications": {
+      "Storage": "2TB SSD",
+      "Graphics": "8K with ray tracing",
+      "Controller": "DualSense",
+      "Audio": "Tempest 3D AudioTech"
+    },
+    "createdAt": "2024-08-20T11:30:00.000Z",
+    "updatedAt": "2024-09-20T14:00:00.000Z"
+  },
+  {
+    "id": "23",
+    "name": "The North Face Venture 2 Jacket",
+    "description": "Lightweight, waterproof jacket for hiking and outdoor adventures.",
+    "price": 99,
+    "category": "Clothing",
+    "subcategory": "Jackets",
+    "brand": "The North Face",
+    "rating": 4.6,
+    "reviewCount": 1890,
+    "images": [
+      "https://images.unsplash.com/photo-1514989940723-e8e51635b782?w=800",
+      "https://images.unsplash.com/photo-1504280390367-5f8a8d0a59d2?w=800"
+    ],
+    "inStock": true,
+    "stockQuantity": 40,
+    "tags": ["Waterproof", "Lightweight", "Outdoor", "Hiking"],
+    "features": [
+      "DryVent waterproof fabric",
+      "Breathable and windproof",
+      "Adjustable hood",
+      "Packable into its own pocket"
+    ],
+    "specifications": {
+      "Material": "DryVent nylon",
+      "Fit": "Regular",
+      "Hood": "Adjustable",
+      "Waterproof": "Yes"
+    },
+    "createdAt": "2024-07-15T12:00:00.000Z",
+    "updatedAt": "2024-09-18T16:45:00.000Z"
+  },
+  {
+    "id": "24",
+    "name": "JBL Flip 6 Bluetooth Speaker",
+    "description": "Portable waterproof speaker with powerful sound and up to 12 hours of playtime.",
+    "price": 129,
+    "category": "Electronics",
+    "subcategory": "Speakers",
+    "brand": "JBL",
+    "rating": 4.7,
+    "reviewCount": 2678,
+    "images": [
+      "https://images.unsplash.com/photo-1589010588553-2a2232e1e03d?w=800",
+      "https://images.unsplash.com/photo-1590658006821-04f3a80d0e7d?w=800"
+    ],
+    "inStock": true,
+    "stockQuantity": 50,
+    "tags": ["Bluetooth", "Waterproof", "Portable", "Bass"],
+    "features": [
+      "IP67 waterproof and dustproof",
+      "12 hours of playtime",
+      "JBL PartyBoost for stereo pairing",
+      "Bold and immersive sound"
+    ],
+    "specifications": {
+      "Battery": "12 hours",
+      "Waterproof": "IP67",
+      "Connectivity": "Bluetooth 5.1",
+      "Sound": "JBL Pure Bass"
+    },
+    "createdAt": "2024-06-10T10:00:00.000Z",
+    "updatedAt": "2024-09-22T11:30:00.000Z"
+  },
+  {
+    "id": "25",
+    "name": "Yeti Rambler 20 oz Tumbler",
+    "description": "Durable stainless steel tumbler with double-wall insulation for hot or cold drinks.",
+    "price": 35,
+    "category": "Accessories",
+    "subcategory": "Drinkware",
+    "brand": "Yeti",
+    "rating": 4.8,
+    "reviewCount": 3987,
+    "images": [
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800",
+      "https://images.unsplash.com/photo-1607013407446-36e1a9a4e6a3?w=800"
+    ],
+    "inStock": true,
+    "stockQuantity": 100,
+    "tags": ["Insulated", "Stainless Steel", "Durable", "Tumbler"],
+    "features": [
+      "Double-wall vacuum insulation",
+      "MagSlider lid",
+      "Dishwasher safe",
+      "Keeps drinks hot or cold for hours"
+    ],
+    "specifications": {
+      "Material": "18/8 stainless steel",
+      "Capacity": "20 oz",
+      "Insulation": "Double-wall vacuum",
+      "Lid": "MagSlider"
+    },
+    "createdAt": "2024-05-25T09:00:00.000Z",
+    "updatedAt": "2024-09-15T13:00:00.000Z"
+  },
+  {
+    "id": "26",
+    "name": "Bose SoundLink Revolve+ II",
+    "description": "Portable 360-degree Bluetooth speaker with immersive sound and voice assistant.",
+    "price": 299,
+    "category": "Electronics",
+    "subcategory": "Speakers",
+    "brand": "Bose",
+    "rating": 4.6,
+    "reviewCount": 1789,
+    "images": [
+      "https://images.unsplash.com/photo-1568254183919-733b6544f745?w=800",
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800"
+    ],
+    "inStock": true,
+    "stockQuantity": 30,
+    "tags": ["Bluetooth", "360 Sound", "Portable", "Voice Assistant"],
+    "features": [
+      "360-degree sound coverage",
+      "Up to 17 hours battery life",
+      "IP55 water and dust resistant",
+      "Built-in microphone for calls"
+    ],
+    "specifications": {
+      "Battery": "17 hours",
+      "Water Resistance": "IP55",
+      "Connectivity": "Bluetooth 4.2",
+      "Sound": "360-degree"
+    },
+    "createdAt": "2024-07-01T11:00:00.000Z",
+    "updatedAt": "2024-09-20T12:15:00.000Z"
+  },
+  {
+    "id": "27",
+    "name": "Columbia Bugaboo II Fleece Jacket",
+    "description": "Warm, versatile fleece jacket with water-resistant overlay for outdoor use.",
+    "price": 120,
+    "category": "Clothing",
+    "subcategory": "Jackets",
+    "brand": "Columbia",
+    "rating": 4.5,
+    "reviewCount": 1345,
+    "images": [
+      "https://images.unsplash.com/photo-1512436998370-71f901093ff3?w=800",
+      "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=800"
+    ],
+    "inStock": true,
+    "stockQuantity": 45,
+    "tags": ["Fleece", "Water-Resistant", "Outdoor", "Warm"],
+    "features": [
+      "Omni-Heat thermal reflective lining",
+      "Water-resistant overlay",
+      "Zippered hand pockets",
+      "Adjustable hem and cuffs"
+    ],
+    "specifications": {
+      "Material": "Polyester fleece",
+      "Lining": "Omni-Heat reflective",
+      "Fit": "Regular",
+      "Pockets": "Zippered"
+    },
+    "createdAt": "2024-08-10T14:00:00.000Z",
+    "updatedAt": "2024-09-18T10:00:00.000Z"
+  },
+  {
+    "id": "28",
+    "name": "Logitech MX Master 3S Mouse",
+    "description": "Advanced wireless mouse with ergonomic design and ultra-fast scrolling.",
+    "price": 99,
+    "category": "Electronics",
+    "subcategory": "Computer Accessories",
+    "brand": "Logitech",
+    "rating": 4.7,
+    "reviewCount": 2567,
+    "images": [
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800",
+      "https://images.unsplash.com/photo-1593642632823-8f785ba67e45?w=800"
+    ],
+    "inStock": true,
+    "stockQuantity": 60,
+    "tags": ["Wireless", "Ergonomic", "Precision", "Mouse"],
+    "features": [
+      "8K DPI sensor for precision",
+      "MagSpeed electromagnetic scrolling",
+      "Customizable buttons",
+      "Up to 70 days battery life"
+    ],
+    "specifications": {
+      "Sensor": "8K DPI",
+      "Battery": "70 days",
+      "Connectivity": "USB-C, Bluetooth",
+      "Scroll": "MagSpeed"
+    },
+    "createdAt": "2024-06-15T10:00:00.000Z",
+    "updatedAt": "2024-09-22T15:00:00.000Z"
+  },
+  {
+    "id": "29",
+    "name": "Osprey Atmos AG 65 Backpack",
+    "description": "High-performance backpack with Anti-Gravity suspension for long hikes.",
+    "price": 270,
+    "category": "Accessories",
+    "subcategory": "Backpacks",
+    "brand": "Osprey",
+    "rating": 4.8,
+    "reviewCount": 987,
+    "images": [
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800",
+      "https://images.unsplash.com/photo-1504280390367-5f8a8d0a59d2?w=800"
+    ],
+    "inStock": true,
+    "stockQuantity": 20,
+    "tags": ["Backpacking", "Anti-Gravity", "Hiking", "Durable"],
+    "features": [
+      "Anti-Gravity suspension system",
+      "65L capacity",
+      "Adjustable torso length",
+      "Multiple storage pockets"
+    ],
+    "specifications": {
+      "Capacity": "65L",
+      "Material": "Nylon",
+      "Suspension": "Anti-Gravity",
+      "Weight": "4.5 lbs"
+    },
+    "createdAt": "2024-07-20T12:00:00.000Z",
+    "updatedAt": "2024-09-15T11:00:00.000Z"
+  },
+  {
+    "id": "30",
+    "name": "Nespresso Vertuo Coffee Machine",
+    "description": "Versatile coffee and espresso machine with barcode technology for perfect brews.",
+    "price": 199,
+    "category": "Home Appliances",
+    "subcategory": "Kitchen Appliances",
+    "brand": "Nespresso",
+    "rating": 4.6,
+    "reviewCount": 2345,
+    "images": [
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800",
+      "https://images.unsplash.com/photo-1587314168485-3236d671c1f7?w=800"
+    ],
+    "inStock": true,
+    "stockQuantity": 35,
+    "tags": ["Coffee", "Espresso", "Capsule", "Automatic"],
+    "features": [
+      "Barcode reading for brew customization",
+      "Brews coffee and espresso",
+      "Fast heat-up in 15 seconds",
+      "Automatic capsule ejection"
+    ],
+    "specifications": {
+      "Brew Type": "Coffee and espresso",
+      "Heat-Up Time": "15 seconds",
+      "Capsule System": "Vertuo",
+      "Water Tank": "40 oz"
+    },
+    "createdAt": "2024-06-01T09:30:00.000Z",
+    "updatedAt": "2024-09-20T14:30:00.000Z"
+  }
+]
